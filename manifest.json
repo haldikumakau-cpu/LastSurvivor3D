@@ -1,24 +1,27 @@
+
 {
-  "background_color": "#0b0f14",
-  "dir": "ltr",
-  "display": "standalone",
+  "id": "./",
   "name": "LAST SURVIVOR 3D",
-  "orientation": "landscape",
-  "scope": "./",
   "short_name": "LAST SURVIVOR",
-  "start_url": "./",
-  "theme_color": "#f5a623",
-  "description": "A realistic 3D offline survival adventure game. Explore, collect resources, complete missions and survive.",
+  "description": "A realistic 3D offline survival adventure game",
   "lang": "id",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0b0f14",
+  "theme_color": "#f5a623",
   "categories": [
-    "entertainment"
+    "entertainment",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
-,
-"icons": [
-  {
-    "src": "./icon-192.png",
-    "sizes": "192x192",
-    "type": "image/png"
-  }
-]
